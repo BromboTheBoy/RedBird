@@ -27,6 +27,8 @@
 
     html { scroll-behavior: smooth; }
 
+    .mobile-menu { display: none; }
+
     body {
       background: var(--rb-black);
       color: var(--rb-bone);
@@ -374,7 +376,7 @@
       .nav-links, .nav-cta { display: none; }
       .nav-hamburger { display: flex; }
       .mobile-menu {
-        display: none; position: fixed; inset: 58px 0 0;
+        display: none; position: fixed; top: 58px; left: 0; right: 0; bottom: 0;
         background: var(--rb-black); z-index: 99; padding: 2rem 2.5rem;
         flex-direction: column; gap: 0; overflow-y: auto;
       }
@@ -413,17 +415,6 @@
 </head>
 <body>
 
-<!-- MOBILE MENU -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#disciplines" onclick="closeMenu()">Disciplines</a>
-  <a href="#classes" onclick="closeMenu()">Classes</a>
-  <a href="#schedule" onclick="closeMenu()">Schedule</a>
-  <a href="#instructors" onclick="closeMenu()">Instructors</a>
-  <a href="#membership" onclick="closeMenu()">Membership</a>
-  <a href="#contact" onclick="closeMenu()">Contact</a>
-  <a href="#contact" class="mob-cta" onclick="closeMenu()">Join the club</a>
-</div>
-
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo"><span class="bird-mark">✦</span> RED BIRD</a>
@@ -440,6 +431,17 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
+
+<!-- MOBILE MENU (placed after nav so it overlays correctly) -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#disciplines" onclick="closeMenu()">Disciplines</a>
+  <a href="#classes" onclick="closeMenu()">Classes</a>
+  <a href="#schedule" onclick="closeMenu()">Schedule</a>
+  <a href="#instructors" onclick="closeMenu()">Instructors</a>
+  <a href="#membership" onclick="closeMenu()">Membership</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#contact" class="mob-cta" onclick="closeMenu()">Join the club</a>
+</div>
 
 <!-- HERO -->
 <div class="hero">
